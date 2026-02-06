@@ -1,0 +1,78 @@
+#!/bin/bash
+# Download all product images from exposingfoodtoxins.com
+
+cd "$(dirname "$0")/.."
+
+echo "Downloading bread product images..."
+mkdir -p images/bread
+
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Natures-Own-Butter-Bread.png" -o "images/bread/Natures-Own-Butter-Bread.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Natures-Own-Perfectly-Crafted-White.png" -o "images/bread/Natures-Own-Perfectly-Crafted-White.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Daves-Killer-Bread-White-Done-Right.png" -o "images/bread/Daves-Killer-Bread-White-Done-Right.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Daves-Killer-Bread-21-Whole-Grain.png" -o "images/bread/Daves-Killer-Bread-21-Whole-Grain.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Wonder-Bread-Classic.png" -o "images/bread/Wonder-Bread-Classic.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Sara-Lee-Honey-Wheat.png" -o "images/bread/Sara-Lee-Honey-Wheat.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Sara-Lee-Artesano-White.png" -o "images/bread/Sara-Lee-Artesano-White.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Pepperidge-Farm-Farmhouse-Hearty-White.png" -o "images/bread/Pepperidge-Farm-Farmhouse-Hearty-White.png"
+
+echo "Downloading candy product images..."
+mkdir -p images/candy
+
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Black-Forest-Gummies.png" -o "images/candy/Black-Forest-Gummies.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Black-Forest-Organic.png" -o "images/candy/Black-Forest-Organic.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Laffy-Taffy-Lemon.png" -o "images/candy/Laffy-Taffy-Banana.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Laffy-Taffy-Cherry-Flavor.png" -o "images/candy/Laffy-Taffy-Cherry.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Nerds-Grape.png" -o "images/candy/Nerds-Grape.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Nerds-Strawberry.png" -o "images/candy/Nerds-Strawberry.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Nerds-Gummy-Cluster.png" -o "images/candy/Nerds-Gummy-Cluster.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Sweet-Tart-Original.png" -o "images/candy/SweeTarts-Original.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Sweet-Tarts-Rope.png" -o "images/candy/SweeTarts-Rope.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Trolli-Sour-Brite-Crawler.png" -o "images/candy/Trolli-Sour-Brite-Crawlers.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Hersheys-Chocolate.png" -o "images/candy/Hersheys-Chocolate.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Hersheys-Cookies-Creme.png" -o "images/candy/Hersheys-Cookies-Creme.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Jolly-Rancher-Sour-Apple.png" -o "images/candy/Jolly-Rancher-Sour-Apple.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Jolly-Rancher-Strawberry.png" -o "images/candy/Jolly-Rancher-Strawberry.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Reeses-Peanut-Butter-Cups.png" -o "images/candy/Reeses-Peanut-Butter-Cups.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Whoppers.png" -o "images/candy/Whoppers.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Twizzlers-Strawberry.png" -o "images/candy/Twizzlers-Strawberry.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Twizzlers-Cherry.png" -o "images/candy/Twizzlers-Cherry.png"
+
+# Additional candy images
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Yum-Earth-Lolli-Pops.png" -o "images/candy/Yum-Earth-Lolli-Pops.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Yum-Earth-Gummies.png" -o "images/candy/Yum-Earth-Gummies.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Milky-Way-Bar.png" -o "images/candy/Milky-Way-Bar.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Yum-Earth-Choco-Yums.png" -o "images/candy/Yum-Earth-Choco-Yums.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Yum-Earth-Chewys.png" -o "images/candy/Yum-Earth-Chewys.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Yum-Earth-Giggles.png" -o "images/candy/Yum-Earth-Giggles.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Unreal-Peanut-Butter-Cup.png" -o "images/candy/Unreal-Peanut-Butter-Cup.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Unreal-Dark-Chocolate-Coconut-Bar.png" -o "images/candy/Unreal-Dark-Chocolate-Coconut-Bar.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Unreal-Dark-Chocolate-Caramel-Peanut-Nougat-Bar.png" -o "images/candy/Unreal-Dark-Chocolate-Caramel-Peanut-Nougat-Bar.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Twizzlers-Watermelon.png" -o "images/candy/Twizzlers-Watermelon.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Twix.png" -o "images/candy/Twix.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Tootsie-Roll.png" -o "images/candy/Tootsie-Roll.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Tootsie-Roll-Vanilla.png" -o "images/candy/Tootsie-Roll-Vanilla.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Tootsie-Fruit-Chew-Lime.png" -o "images/candy/Tootsie-Fruit-Chew-Lime.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Three-Musketeers.png" -o "images/candy/Three-Musketeers.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Swedish-Fish.png" -o "images/candy/Swedish-Fish.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Sour-Patch-Kids.png" -o "images/candy/Sour-Patch-Kids.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Sour-Patch-Kids-Watermelon.png" -o "images/candy/Sour-Patch-Kids-Watermelon.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Sour-Patch-Kids-Tropical.png" -o "images/candy/Sour-Patch-Kids-Tropical.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Snickers.png" -o "images/candy/Snickers.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Smart-Sweets-Sweet-Fish.png" -o "images/candy/Smart-Sweets-Sweet-Fish.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Smart-Sweets-Red-Twists.png" -o "images/candy/Smart-Sweets-Red-Twists.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Smart-Sweets-Caramels.png" -o "images/candy/Smart-Sweets-Caramels.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Skittles.png" -o "images/candy/Skittles.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/MM.png" -o "images/candy/MM.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Kit-Kat.png" -o "images/candy/Kit-Kat.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Dots.png" -o "images/candy/Dots.png"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Annies-Organic-Berry-Patch-Fruit-Snacks.png" -o "images/candy/Annies-Organic-Berry-Patch-Fruit-Snacks.png"
+
+echo "Downloading PDF reports..."
+mkdir -p pdfs
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/02/Bread-Testing-Details-FINAL.pdf" -o "pdfs/Bread-Testing-Details.pdf"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Candy-Arsenic.v5.pdf" -o "pdfs/Candy-Arsenic-Testing.pdf"
+curl -sL "https://exposingfoodtoxins.com/wp-content/uploads/2026/01/Formula.v4.pdf" -o "pdfs/Formula-Toxins.pdf"
+
+echo "Download complete!"
+echo "Images saved to: images/"
+echo "PDFs saved to: pdfs/"
